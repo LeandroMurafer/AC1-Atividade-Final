@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>Catálogo de Produtos</h2>
+
+  <div *ngIf="produtos.length === 0">
+    <p>Nenhum produto disponível no momento.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card" *ngFor="let p of produtos">
+      <h3>{{ p.nome }}</h3>
+      <p><strong>Preço:</strong> R$ {{ p.preco }}</p>
+      
+      <button 
+        [disabled]="!p.emEstoque"
+        [style.background-color]="p.emEstoque ? '#28a745' : 'gray'"
+        (click)="irParaDetalhes(p.id)">
+        {{ p.emEstoque ? 'Comprar' : 'Indisponível' }}
+      </button>
+    </div>
+  </div>
+</div>

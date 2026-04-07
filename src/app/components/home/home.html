@@ -1,0 +1,17 @@
+<div class="container">
+  <h1>Bem-vindo à TechStore</h1>
+  
+  <div *ngIf="showBanner" class="promo-banner">
+    <h2>🎉 OFERTA RELÂMPAGO: 30% OFF em Periféricos! 🎉</h2>
+    <p>Use o cupom: ANGULAR30</p>
+  </div>
+
+  <button class="btn-toggle" (click)="toggleBanner()">
+    {{ showBanner ? 'Ocultar Promoções' : 'Ver Promoções' }}
+  </button>
+
+  <section class="info-section">
+    <p>Navegue pelo nosso catálogo e encontre os melhores preços.</p>
+    <button routerLink="/produtos" class="btn-primary">Ver Produtos</button>
+  </section>
+</div>

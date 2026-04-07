@@ -1,0 +1,7 @@
+<div class="container" *ngIf="produto">
+  <h1>{{ produto.nome }}</h1>
+  <p><strong>Descrição:</strong> {{ produto.descricao }}</p>
+  <p><strong>Preço:</strong> R$ {{ produto.preco }}</p>
+  <p><strong>Status:</strong> {{ produto.emEstoque ? 'Em estoque' : 'Esgotado' }}</p>
+  
+  <button (click)="voltar()">Voltar</button>
